@@ -56,7 +56,7 @@
     for (let i = 0; i < buffer.length; i++) {
       if (!operatori.includes(buffer[i])) {
         n += buffer[i].toString();
-        if (i = buffer.length - 1) {
+        if (i == buffer.length - 1) {
           parsed.push(parseFloat(n));
         }
       } else {
