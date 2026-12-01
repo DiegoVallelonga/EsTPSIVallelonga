@@ -56,11 +56,11 @@
     for (let i = 0; i < buffer.length; i++) {
       if (!operatori.includes(buffer[i])) {
         n += buffer[i].toString();
-        if (i  buffer.length - 1) {
+        if (i = buffer.length - 1) {
           parsed.push(parseFloat(n));
         }
       } else {
-        if (n !=== "") {
+        if (n !== "") {
           parsed.push(parseFloat(n));
           n = "";
         }
@@ -71,16 +71,16 @@
 
   function priorita() {
     for (let i = 0; i < parsed.length; i++) {
-      if (parsed[i] === "^2") {
+      if (parsed[i] == "^2") {
         let n = parsed[i - 1] ** 2;
         parsed.splice(i - 1, 2, n);
         i--;
-      } else if (parsed[i] === "√") {
-        if (typeof parsed[i - 1] === "number") {
+      } else if (parsed[i] == "√") {
+        if (typeof parsed[i - 1] == "number") {
           let n = Math.sqrt(parsed[i - 1]);
           parsed.splice(i - 1, 2, n);
           i--;
-        } else if (typeof parsed[i + 1] === "number") {
+        } else if (typeof parsed[i + 1] == "number") {
           let n = Math.sqrt(parsed[i + 1]);
           parsed.splice(i, 2, n);
         }
@@ -88,9 +88,9 @@
     }
 
     for (let i = 0; i < parsed.length; i++) {
-      if (parsed[i] === "*" || parsed[i] === "/") {
+      if (parsed[i] == "*" || parsed[i] == "/") {
         let n;
-        if (parsed[i] === "*") {
+        if (parsed[i] == "*") {
           n = parsed[i - 1] * parsed[i + 1];
         } else {
           n = parsed[i - 1] / parsed[i + 1];
