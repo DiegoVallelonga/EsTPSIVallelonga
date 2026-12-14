@@ -225,7 +225,7 @@ function renderInserimento() {
   contenitore.innerHTML = "";
   var prodotti = leggiProdotti();
   if (prodotti.length == 0) {
-    contenitore.appendChild(el("p", "Nessun oggetto inserito. Compila il modulo qui sopra.", "vuoto"));
+    contenitore.appendChild(el("p", "Nessun oggetto inserito.", "vuoto"));
     return;
   }
   for (var i = 0; i < prodotti.length; i++) {
@@ -306,7 +306,7 @@ function renderVetrina() {
   var qta = quantita();
 
   if (prodotti.length == 0) {
-    griglia.appendChild(el("p", "La vetrina è vuota. Inserisci prima qualche oggetto in vendita.", "vuoto"));
+    griglia.appendChild(el("p", "La vetrina è vuota.", "vuoto"));
   }
   for (var i = 0; i < prodotti.length; i++) {
     griglia.appendChild(schedaProdotto(prodotti[i], i));
@@ -361,7 +361,7 @@ function renderScontrino() {
 
   var testo = localStorage.getItem("scontrino");
   if (testo == null || testo == "") {
-    contenitore.appendChild(el("p", "Nessun acquisto da mostrare. Aggiungi degli oggetti al carrello e premi Acquista.", "vuoto"));
+    contenitore.appendChild(el("p", "Nessun acquisto da mostrare.", "vuoto"));
     return;
   }
 
