@@ -25,7 +25,6 @@
       <label for="descrizione">Descrizione</label>
       <textarea id="descrizione" rows="3" maxlength="120"></textarea>
       <button class="principale" onclick="aggiungiProdotto()">Aggiungi alla vetrina</button>
-      <button class="secondario" onclick="caricaEsempi()">Carica oggetti di esempio</button>
       <p id="messaggio-inserimento" class="messaggio"></p>
     </div>
     <div class="pannello">
@@ -189,19 +188,6 @@ function aggiungiProdotto() {
   document.getElementById("descrizione").value = "";
   messaggio.className = "messaggio ok";
   messaggio.textContent = "\"" + nome + "\" aggiunto alla vetrina.";
-  renderInserimento();
-}
-
-function caricaEsempi() {
-  var prodotti = leggiProdotti();
-  prodotti.push({ nome: "Zaino da trekking", prezzo: 49.9, descrizione: "30 litri, impermeabile" });
-  prodotti.push({ nome: "Borraccia in acciaio", prezzo: 14.5, descrizione: "750 ml, mantiene il freddo 24 ore" });
-  prodotti.push({ nome: "Lampada da scrivania", prezzo: 22, descrizione: "LED regolabile, luce calda" });
-  prodotti.push({ nome: "Quaderno a quadretti", prezzo: 3.2, descrizione: "80 fogli, copertina rigida" });
-  salvaProdotti(prodotti);
-  var messaggio = document.getElementById("messaggio-inserimento");
-  messaggio.className = "messaggio ok";
-  messaggio.textContent = "Oggetti di esempio aggiunti.";
   renderInserimento();
 }
 
