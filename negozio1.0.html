@@ -398,15 +398,14 @@ function renderScontrino() {
 
 function stampaScontrino() {
   if (document.getElementById("area-scontrino") == null) {
-    alert("Non c'è nessuno scontrino da stampare.");
+    alert("Non c'è nessun scontrino da stampare.");
     return;
   }
-  printJS({
+  printJS{
     printable: "area-scontrino",
     type: "html",
     documentTitle: "Scontrino Bottega",
-    style: "body{font-family:'Courier New',monospace;} h3{text-align:center;margin:0 0 4px;} .centro{text-align:center;margin:2px 0;} table{width:100%;border-collapse:collapse;margin:12px 0;} th{text-align:left;border-bottom:1px dashed #000;} .dx{text-align:right;} .linea{border-top:1px dashed #000;padding-top:8px;display:flex;justify-content:space-between;} .grande{font-size:1.2em;font-weight:bold;}"
-  });
+  };
 }
 
 var paginaSalvata = localStorage.getItem("paginaCorrente");
