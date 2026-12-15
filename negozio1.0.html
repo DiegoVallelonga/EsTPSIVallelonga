@@ -338,8 +338,6 @@ function acquista() {
 
   localStorage.setItem("numeroScontrino", numero);
   localStorage.setItem("scontrino", righe.join(";;"));
-  localStorage.setItem("scontrinoNumero", numero);
-  localStorage.setItem("scontrinoData", new Date().toLocaleString("it-IT"));
   localStorage.setItem("carrello", "");
   mostra("scontrino");
 }
@@ -356,8 +354,7 @@ function renderScontrino() {
 
   var area = el("div");
   area.id = "area-scontrino";
-  area.appendChild(el("p", localStorage.getItem("scontrinoData"), "centro"));
-
+  
   var tabella = el("table");
   var intestazione = el("tr");
   intestazione.appendChild(el("th", "Articolo"));
