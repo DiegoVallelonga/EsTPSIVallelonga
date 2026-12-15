@@ -6,7 +6,7 @@
 <body>
 
 <header>
-  <h1>Bottega</h1>
+  <h1>Negozio</h1>
   <nav>
     <button id="nav-inserimento" onclick="mostra('inserimento')">Inserisci oggetti</button>
     <button id="nav-vetrina" onclick="mostra('vetrina')">Vetrina</button>
@@ -356,7 +356,7 @@ function renderScontrino() {
 
   var area = el("div");
   area.id = "area-scontrino";
-  area.appendChild(el("h3", "BOTTEGA"));
+  area.appendChild(el("h3", "NEGOZIO"));
   area.appendChild(el("p", "Scontrino n. " + localStorage.getItem("scontrinoNumero"), "centro"));
   area.appendChild(el("p", localStorage.getItem("scontrinoData"), "centro"));
 
@@ -399,7 +399,7 @@ function stampaScontrino() {
   printJS({
     printable: "area-scontrino",
     type: "html",
-    documentTitle: "Scontrino Bottega",
+    documentTitle: "Scontrino Negozio",
   });
 }
 
