@@ -404,11 +404,11 @@ function stampaScontrino() {
     alert("Non c'è nessun scontrino da stampare.");
     return;
   }
-  printJS{
+  printJS({
     printable: "area-scontrino",
     type: "html",
     documentTitle: "Scontrino Bottega",
-  };
+  });
 }
 
 var paginaSalvata = localStorage.getItem("paginaCorrente");
