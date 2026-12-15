@@ -356,8 +356,6 @@ function renderScontrino() {
 
   var area = el("div");
   area.id = "area-scontrino";
-  area.appendChild(el("h3", "NEGOZIO"));
-  area.appendChild(el("p", "Scontrino n. " + localStorage.getItem("scontrinoNumero"), "centro"));
   area.appendChild(el("p", localStorage.getItem("scontrinoData"), "centro"));
 
   var tabella = el("table");
