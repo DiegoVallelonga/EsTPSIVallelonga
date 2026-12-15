@@ -17,7 +17,7 @@
 <main>
   <section id="pagina-inserimento">
     <div class="pannello">
-      <h2>Inserisci un oggetto in vendita</h2>
+      <h2>Inserisci</h2>
       <label for="nome">Nome</label>
       <input type="text" id="nome" maxlength="40">
       <br>
@@ -214,7 +214,7 @@ function renderInserimento() {
   contenitore.innerHTML = "";
   var prodotti = leggiProdotti();
   if (prodotti.length == 0) {
-    contenitore.appendChild(el("p", "Nessun oggetto inserito.", "vuoto"));
+    contenitore.appendChild(el("p", "Nessun articolo inserito.", "vuoto"));
     return;
   }
   for (var i = 0; i < prodotti.length; i++) {
